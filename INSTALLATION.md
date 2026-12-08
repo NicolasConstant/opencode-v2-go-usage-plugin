@@ -33,17 +33,17 @@ If `git` is unavailable, download and extract the zip instead:
 
 ```powershell
 $repo = Join-Path $env:TEMP ("opencode-v2-go-usage-plugin_" + [guid]::NewGuid().ToString("N").Substring(0, 8))
-curl.exe -L -o "$repo.zip" https://github.com/NicolasConstant/opencode-v2-go-usage-plugin/archive/refs/heads/main.zip
+curl.exe -L -o "$repo.zip" https://github.com/NicolasConstant/opencode-v2-go-usage-plugin/archive/refs/heads/master.zip
 Expand-Archive "$repo.zip" -DestinationPath $repo
 ```
 
 ```sh
 repo="$(mktemp -d)"
-curl -L "$repo.zip" https://github.com/NicolasConstant/opencode-v2-go-usage-plugin/archive/refs/heads/main.zip
+curl -L "$repo.zip" https://github.com/NicolasConstant/opencode-v2-go-usage-plugin/archive/refs/heads/master.zip
 unzip "$repo.zip" -d "$repo"
 ```
 
-A zip extraction nests the files under `opencode-v2-go-usage-plugin-main/`; in that case `<repo>` below means that subfolder. Whatever the method, `<repo>` from here on means the folder that contains `README.md`, `INSTALLATION.md`, and `plugins/go-usage/`.
+A zip extraction nests the files under `opencode-v2-go-usage-plugin-master/`; in that case `<repo>` below means that subfolder. Whatever the method, `<repo>` from here on means the folder that contains `README.md`, `INSTALLATION.md`, and `plugins/go-usage/`.
 
 ## Security audit (mandatory — before installing anything)
 
